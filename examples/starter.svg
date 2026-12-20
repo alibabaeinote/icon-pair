@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300" role="img" aria-labelledby="title description">
-<title id="title">Icon UI starter</title><desc id="description">Search, Document, and Forward shown in Outline and Flat.</desc>
+<title id="title">Icon Pair starter</title><desc id="description">Search, Document, and Forward shown in Outline and Flat.</desc>
 <rect width="780" height="300" rx="22" fill="#F2F5FB"/>
 <path d="M142 166h595" stroke="#CBD6E6"/>
 <g fill="#42516A" font-family="system-ui,sans-serif" font-size="16"><text x="35" y="110">Outline</text><text x="35" y="225">Flat</text></g>
