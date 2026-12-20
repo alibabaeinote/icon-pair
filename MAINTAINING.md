@@ -1,4 +1,4 @@
-# Maintaining Icon UI
+# Maintaining Icon Pair
 
 - Keep `skills/icon-ui/SKILL.md` concise. Put stable geometry in the construction spec and editor-specific steps in the workflow. Do not turn a single client’s naming or fonts into a global requirement.
 - A proposed change needs: the user problem, before/after on the starter cases, 16/20/24 px checks, affected tokens or naming, and an RTL fix/no-change explanation. Record the Figma platform tested and any unresolved limitations.
