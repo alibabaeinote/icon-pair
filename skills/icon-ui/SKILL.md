@@ -3,7 +3,7 @@ name: icon-ui
 description: Design new UI icons or extend an existing icon family as editable Outline and Flat component variants in Figma. Use for icon inventories, metaphor selection, vector construction, and consistency reviews. Do not use for illustration, logos, or raster-first artwork.
 ---
 
-# Icon UI
+# Icon Pair
 
 The source of truth is the **editable Figma component set**. This workflow does not require the Figma MCP server, an external generator, or exported assets.
 
